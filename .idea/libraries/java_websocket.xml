@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="java-websocket">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/lib/java-websocket.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
